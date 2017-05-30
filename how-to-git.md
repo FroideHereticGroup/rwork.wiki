@@ -5,6 +5,10 @@
 * 初期設定
 
 ```
+$ mkdir <ディレクトリ名>
+
+$ cd <ディレクトリ名>
+
 $ git init
 or
 $ git clone <リモートURL>
